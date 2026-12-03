@@ -10,11 +10,16 @@ proxies:
     name: 自用
     server: frp-toe.com
     port: 57915
+  - type: socks5
+    name: 华太云
+    server: 180.97.221.152
+    port: 7890
 proxy-groups:
   - name: Proxy
     type: select
     proxies:
       - 自用
+      - 华太云
 rules:
   - null
   - DOMAIN-SUFFIX,mzstatic.com,DIRECT
